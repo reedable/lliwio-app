@@ -26,3 +26,7 @@ app is served from GitHub Pages.
 - `npm run generate-app-icons` — regenerate the PWA icons in `public/icons/`
   from the source images in `assets-src/`, using the Framework7 CLI. This is the
   only thing that reads `framework7.json`.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for the branching workflow.
