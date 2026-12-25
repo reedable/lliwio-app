@@ -26,10 +26,10 @@ describe("precision used by the color editor", () => {
       expect(channels.slice(0, 2), value).toEqual([0, 0]);
       expect(formatChannels(channels, "hsl"), value).toMatch(/^hsla\(0, 0%, /);
     }
-    expect(formatChannels(colorChannels("#363636", "hsl"), "hsl"))
-      .toBe("hsla(0, 0%, 21.176%, 1)");
-    expect(formatChannels(colorChannels("hsla(340, 3.9238e-14%, 21.221%, 1)", "hsl"), "hsl"))
-      .toBe("hsla(0, 0%, 21.221%, 1)");
+    expect(formatChannels(colorChannels("#363636", "hsl"), "hsl")).toBe("hsla(0, 0%, 21.176%, 1)");
+    expect(formatChannels(colorChannels("hsla(340, 3.9238e-14%, 21.221%, 1)", "hsl"), "hsl")).toBe(
+      "hsla(0, 0%, 21.221%, 1)",
+    );
   });
 
   it("normalizes neutral HSL residue while preserving lightness and alpha", () => {
