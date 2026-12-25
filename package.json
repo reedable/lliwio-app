@@ -41,13 +41,24 @@
     "@vitejs/plugin-react": "^6.0.5",
     "cpy-cli": "^7.0.0",
     "cross-env": "^10.1.0",
-    "oxfmt": "^0.65.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.80.0",
     "postcss-preset-env": "^11.3.2",
     "typescript": "^7.0.2",
     "vite": "^8.2.1",
     "vitest": "^4.1.11",
     "workbox-cli": "^7.4.1"
+  },
+  "overrides": {
+    "external-editor": {
+      "tmp": "^0.2.7"
+    },
+    "workbox-build": {
+      "glob": "^14.0.9"
+    },
+    "workbox-cli": {
+      "glob": "^14.0.9"
+    }
   },
   "browserslist": [
     "IOS >= 15",
