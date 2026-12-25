@@ -30,11 +30,11 @@ channel values, also applicable to standalone alpha.
 
 ## Measured results
 
-| Conversion | Sampled minimum significant digits | Maximum error at that precision, in code steps | Failed colors at one fewer digit |
-| --- | ---: | ---: | ---: |
-| sRGB → HSL → sRGB | 5 | 0.085000 | 2,065 |
-| sRGB → OKLCH → sRGB | 6 | 0.142183 | 1,030 |
-| Display P3 → OKLCH → Display P3 | 6 | 0.119009 | 888 |
+| Conversion                      | Sampled minimum significant digits | Maximum error at that precision, in code steps | Failed colors at one fewer digit |
+| ------------------------------- | ---------------------------------: | ---------------------------------------------: | -------------------------------: |
+| sRGB → HSL → sRGB               |                                  5 |                                       0.085000 |                            2,065 |
+| sRGB → OKLCH → sRGB             |                                  6 |                                       0.142183 |                            1,030 |
+| Display P3 → OKLCH → Display P3 |                                  6 |                                       0.119009 |                              888 |
 
 Normalized RGB requires 4 significant digits to recover all 1,024 original codes;
 3 fails. The unrounded conversion baselines stay below 7e-11 code steps.
